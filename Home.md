@@ -106,7 +106,7 @@ The tools we are using to identifying and managing risks are:
 ##### Resolved 
 
 | **ID** | **Ticket** |**Category**| **Risk Impact** |**Probability** | **Priority** |
-| :---: | :---: |---------------|-----------------|--------------|-------|
+| ------- | :---: |---------------|-----------------|--------------|-------|
 | T2-R1  | ~~#70~~  | Requirements | We did the wireframe separately so there were a lot of problems when we compiled our work together such as the design were not consistent.  | High |Serious|
 | T2-R2 | ~~#71~~  | Requirements | Meeting minutes were not done on the week of the meeting. We tend to delay doing the minutes. | Medium | Catastrophic |
 | T2-R3 | ~~#72~~  | Political |In every client meeting, we did not fully utilized the time that is available for us. | Medium |Catastrophic|
