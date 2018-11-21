@@ -98,6 +98,7 @@ The tools we are using to identifying and managing risks are:
 | Priority | Catastrophic, Serious, Minimal |
 
 | **Table** | ID |
+| :---: | ----- |
 | **Description** | Format |
 ### Risk Table Reports
 
